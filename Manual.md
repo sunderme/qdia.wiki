@@ -66,7 +66,15 @@ Elements can be placed, flipping/rotating is possible directly by pressing F/shi
 Middle click places the current element and ends the current command, right-click cancels the current command.
 Left click continues the current command, so multiple copies of the same element may be placed.
 
+# Creating text
+![Toolbar Create Text](images/Toolbar_CreateText.png)
 
+Creating text is started by using Toolbar or the shortcut "t".
+
+On click, the text editor is started. Now text can be put in.
+To end text editing, a click outside the text field is necessary.
+
+Alignment and font can be selected in the toolbar, see section [text editing](#editing-text).
 
 # Editing
 Elements can be moved around via drag and drop.
@@ -107,6 +115,20 @@ The menu "Item" offers editing of selected elements.
 ## Contex menu
 Selected elements have a context menu which is shown on right-click on a selected element/shape.
 It offers the same functions as "Menu Item".
+
+## Editing color
+The color and line style of elements/shapes can be changed via the toolbar. Clicking the drop-down arrow opens the color selection dialog.
+
+![Toolbar Color](images/Toolbar_Color2.png)
+
+![Toolbar Color Dialog](images/Toolbar_ColorDialog.png)
+
+## Editing text
+Text can be edited by double-clicking on it. This open the text editor to change text.
+
+Alignment and font can be changed via the toolbar.
+
+![Toolbar Text](images/Toolbar_text2.png)
 
 # View
 ![Menu View](./images/Menu_View.png)
